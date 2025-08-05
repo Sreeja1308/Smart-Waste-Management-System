@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static\style.css">
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h1>Prediction Result</h1>
+
+    <!-- Show Uploaded Image -->
+    <img src="{{ image_url }}" alt="Uploaded Image" width="300"><br><br>
+
+    <p><strong>Predicted Class:</strong> {{ predicted_class }}</p>
+    <p><strong>Probability:</strong> {{ probability }} %</p>
+
+    <a href="/">Try Another Image</a>
+</body>
+</html>
